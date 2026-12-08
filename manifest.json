@@ -1,6 +1,6 @@
 ﻿{
     "gameTitle":  "Wonderland Online: Safe Haven",
-    "latestVersion":  "1.2.65",
+    "latestVersion":  "1.2.66",
     "patches":  [
                     {
                         "version":  "1.1.0",
@@ -812,6 +812,17 @@
                         "patchNotes":  "December 3 Patch",
                         "fileSizeBytes":  17192805,
                         "sha256":  "445c33a4572816f8e4b65f034cc592d257cb1d64fc3ef76608e0f6e0e6010892",
+                        "fileHashes":  {
+
+                                       }
+                    },
+                    {
+                        "version":  "1.2.66",
+                        "releaseDate":  "2026-12-08",
+                        "downloadUrl":  "https://github.com/wlosafehaven-sketch/WLOSH-Patches/releases/download/v1.2.66/patch_1.2.66.zip",
+                        "patchNotes":  "V60 client",
+                        "fileSizeBytes":  6229739,
+                        "sha256":  "f5ed04fb34a51079d75f4b113e732efaed398bae193344fe08f1275228e4a765",
                         "fileHashes":  {
 
                                        }
